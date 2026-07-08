@@ -11,6 +11,7 @@ Seneca Library started as a C++ console application built around class inheritan
 This project takes that same domain logic — checkout rules, overdue-fine calculation, membership validation, soft-delete records — and reimplements it as a browser-based application, translating a console menu system into a direct-manipulation interface built around an index-card metaphor.
 
 It's not a UI skin over the same code. Every piece of business logic (date validation, the $0.50/day late fee after a 15-day loan period, 5-digit membership number rules, reference-number bookkeeping) was traced from the original C++ source and ported to JavaScript by hand.
+
 ----------------------------------------------------------
 
 Features
@@ -21,6 +22,7 @@ Return — automatically calculates late fees ($0.50/day after a 15-day loan per
 Add / Remove — add new books or publications to the catalog, or retire existing ones
 Adjustable library clock — move the simulated "today" date to see overdue calculations update live
 Real circulation data (330+ records) parsed from the original app's data file format
+
 ----------------------------------------------------------
 
 Tech stack
