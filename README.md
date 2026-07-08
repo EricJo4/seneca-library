@@ -3,6 +3,7 @@
 An interactive library management web app — a full React reimplementation of a C++ console application, built around real circulation data, live overdue-fine calculation, and a card-catalog inspired interface.
 
 Source Code: https://github.com/EricJo4/MyGitHub/tree/main/Academic%20Works/C%2B%2B/Seneca%20Library%20Application
+
 🔗 Live Demo — https://seneca-library.vercel.app/
 ----------------------------------------------------------
 What this is
